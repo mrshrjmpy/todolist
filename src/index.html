@@ -3,30 +3,48 @@
 
     </head>
     <body>
-        <div class="project">
+        <div class="container">
 
-            Miscellaneous
-            <button class="itemButton">add item</button>
+            <div class="left">
+                <div class="project">
+
+                    <div id="misc">
+                        <button class="itemButton">add item</button>
+                    </div>
+
+                </div>
+                <button class="projectButton">add project</button>
+            </div>
+            <div class="item_inputs modal" >
+                <div class="modal-box" id="misc">
+                <div class="toprow"> <div> Enter task details</div> <button class="closeButton">Close</button></div>  
+                    <input type="text" class="title" placeholder="Title">
+                    <input type="text" class="description" placeholder="Description">
+                    <input type="date" class="dueDate" placeholder="Due date">
+                    <select name="priority" class="priority">
+                        <option value="" disabled selected>--Priority-</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>      
+                    </select>   
+                <button class="submitButton">Submit</button>  
+                </div>
+            </div>
+
+            <div class="project_inputs project_modal" >
+                <div class="modal-box" id="misc_proj">
+                <div class="toprow"> <div> Enter task details</div> <button class="closeButton">Close</button></div>  
+                <input type="text" class="title_proj" placeholder="Title">
+                <input type="text" class="description_proj" placeholder="Description">
+
+                <button class="submitButton">Submit</button>  
+                </div>
+            </div>
+            <div class="output">
+                
+            </div>
 
         </div>
-        <button class="projectButton">add project</button>
-    <div class="item_inputs modal" >
-        <div class="modal-box" id="misc">
-         <div class="toprow"> <div> Enter task details</div> <button class="closeButton">Close</button></div>  
-        <input type="text" class="title" placeholder="Title">
-        <input type="text" class="description" placeholder="Description">
-        <input type="date" class="dueDate" placeholder="Due date">
-        <select name="priority" class="priority">
-            <option value="" disabled selected>--Priority-</option>
-            <option value="low">Low</option>
-            <option value="medium">Medium</option>
-            <option value="high">High</option>      
-        </select>   
-        <button class="submitButton">Submit</button>  
-        </div>
-    </div>
-    <div class="output"></div>
-
     </body>
 </html>
 

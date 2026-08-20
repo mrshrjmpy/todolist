@@ -7,14 +7,16 @@ export class item {
     }
 
     static createItem(title, description, dueDate, priority){
-        console.log("in note creation");
         let newItem = new item(title, description, dueDate, priority);
         return newItem;
     }
 
-    markAsComplete(){
-        console.log("in note completion");
+    editStatus(){
+
     }
-    
+
+    editDifficulty(){
+        
+    }
 }
 
