@@ -29,3 +29,6 @@ closeButton.forEach(item => item.addEventListener("click", () => {
     dommp.hideInput();
 }))
 
+document.querySelector(".close-popup").addEventListener("click", () => {
+    document.querySelector(".project-popup").style.display = "none";
+});
